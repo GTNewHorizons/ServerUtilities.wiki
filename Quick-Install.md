@@ -17,4 +17,3 @@ Warning: The example file is made in version 2.7.0 of GTNH and should not be exp
 Some editing IS required. 
 
 But it should give you some idea on how the permission system works.
-
