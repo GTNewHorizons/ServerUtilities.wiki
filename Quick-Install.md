@@ -12,5 +12,5 @@ For server admins, there is much more that ServerUtilities can do, refer to the 
 
 For an example of how the `ranks.txt` could be formatted on a server, with different roles for different permissions look [Here](https://github.com/user-attachments/files/18085428/ranks.txt).
 
-Warning: The example file is made in version 2.7.0 of GTNH and should not be expected to work straight out of the box with different modpacks or versions. Some editing IS required. But it5 should give you some idea on how the permission system works.
+Warning: The example file is made in version 2.7.0 of GTNH and should not be expected to work straight out of the box with different modpacks or versions. Some editing IS required. But it should give you some idea on how the permission system works.
 
